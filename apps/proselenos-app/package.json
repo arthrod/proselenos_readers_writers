@@ -153,7 +153,7 @@
     "jsdom": "^26.1.0",
     "mkdirp": "^3.0.1",
     "node-env-run": "^4.0.2",
-    "postcss": "^8.4.49",
+    "postcss": "^8.5.10",
     "postcss-cli": "^11.0.0",
     "postcss-nested": "^7.0.2",
     "raw-loader": "^4.0.2",
